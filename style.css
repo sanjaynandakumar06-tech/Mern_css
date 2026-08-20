@@ -1,0 +1,109 @@
+.container{
+    display:flex;
+    background-color:aqua;
+    width:400px;
+    height:400px;
+    padding:10px;
+    flex-wrap:wrap;
+    gap:10px;
+    justify-content:center;
+    align-items:center;
+}
+.big-box{
+    display:flex;
+    width:100px;
+    height:100px;
+    gap:10px;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+}
+
+.blue{
+    background-color:rgb(24,17,210);
+}
+.box2{
+    width:100px;
+    height:100px;
+    gap: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color:rgb(161,16,71);
+}
+.box3{
+    width:100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    height:100px;
+    background-color:rgb(223,152,1);
+}
+.box4{
+    width:100px;
+    height:100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color:rgb(111,74,83);
+}
+.box5{
+    width:100px;
+    height:100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color:rgb(111,87,6);
+}
+.small-box{
+    display:flex;
+    width:20px;
+    height:20px;
+    justify-content:center;
+    align-items:center;
+}
+.green{
+    background-color:rgb(21,183,21);
+}
+.maroon{
+    background-color:rgb(98,5,36);
+}
+.lightgreen{
+    background-color:rgb(52,224,17);
+}
+.red{
+    background-color:rgb(217,33,61);
+}
+.yellow{
+    background-color:rgb(231,174,15);
+}
+.led{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:radial-gradient(circle,
+    #ffb3d9 10%,
+    hotpink 40%,
+    #8b004f 100%);
+
+    box-shadow:
+    0 0 5px hotpink,
+    0 0 10px hotpink,
+    0 0 20px deeppink;
+}
+.small-box{
+    display:flex;
+    width:20px;
+    height:20px;
+    justify-content:center;
+    align-items:center;
+
+    transition:0.3s;
+}
